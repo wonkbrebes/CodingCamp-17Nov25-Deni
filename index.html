@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company Profile</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <div class="logo">MyCompany</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#profile">Our Profile</a></li>
+          <li><a href="#headquarters">Headquarters</a></li>
+          <li><a href="#contact">Message Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO / HOME -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <h1>Hi <span id="hero-name">There</span>, Welcome To Our Website</h1>
+        <p>We provide modern technology solutions for your business.</p>
+      </div>
+    </section>
+
+    <!-- OUR PROFILE -->
+    <section id="profile" class="profile">
+      <div class="container">
+        <h2>Our Profile</h2>
+
+        <div class="photo-banner">
+          <p>Photo Banner Placeholder</p>
+        </div>
+
+        <div class="profile-grid">
+          <div class="profile-block">
+            <h3>About The Company</h3>
+            <p>
+              MyCompany is a technology company that focuses on digital
+              transformation, software development, and cloud solutions for
+              businesses of all sizes.
+            </p>
+          </div>
+
+          <div class="profile-block">
+            <h3>Vision</h3>
+            <p>
+              To become a trusted technology partner that empowers organizations
+              to grow faster through innovation.
+            </p>
+          </div>
+
+          <div class="profile-block">
+            <h3>Mission</h3>
+            <ul>
+              <li>Deliver reliable and scalable digital products.</li>
+              <li>Provide excellent support and long-term partnership.</li>
+              <li>Help clients adapt to rapid changes in technology.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HEADQUARTERS -->
+    <section id="headquarters" class="headquarters">
+      <div class="container">
+        <h2>Our Headquarters</h2>
+        <div class="hq-list">
+          <div class="hq-item">
+            <div class="hq-circle"></div>
+            <p>Jakarta</p>
+          </div>
+          <div class="hq-item">
+            <div class="hq-circle"></div>
+            <p>Bandung</p>
+          </div>
+          <div class="hq-item">
+            <div class="hq-circle"></div>
+            <p>Surabaya</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MESSAGE US -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Message Us</h2>
+        <div class="contact-wrapper">
+          <!-- FORM -->
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" />
+              <span class="error" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" />
+              <span class="error" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input id="phone" name="phone" type="tel" />
+              <span class="error" id="phoneError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4"></textarea>
+              <span class="error" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn-submit">Submit</button>
+          </form>
+
+          <!-- PREVIEW / SHOW VALUE -->
+          <div class="message-preview" id="messagePreview">
+            <h3>Submitted Message</h3>
+            <p id="previewEmpty">No message submitted yet.</p>
+
+            <div class="message-card hidden" id="previewCard">
+              <p><strong>Name:</strong> <span id="previewName"></span></p>
+              <p><strong>Email:</strong> <span id="previewEmail"></span></p>
+              <p><strong>Phone:</strong> <span id="previewPhone"></span></p>
+              <p><strong>Message:</strong></p>
+              <p id="previewMessage"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Created by [Your Name]</p>
+    </div>
+  </footer>
+</body>
+</html>
